@@ -263,7 +263,6 @@ log = get_logger(__name__).bind(request_id="abc123")
 
 with context(region="euw1"):
     log.info("start processing")
-    # → includes: region=euw1, request_id=abc123
 ```
 
 **Function tracing** (enable with `DEBUG_TRACE=true`):
